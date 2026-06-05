@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Schermo acceso</string>
+    <string name="status_on">Schermo attivo</string>
+    <string name="status_off">Schermo normale</string>
+    <string name="toggle_on">Attiva</string>
+    <string name="toggle_off">Disattiva</string>
+    <string name="hint">Nessun permesso richiesto. Lo schermo resta acceso solo mentre l\'app è aperta.</string>
+</resources>
